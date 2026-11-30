@@ -7,8 +7,8 @@ description: |
 
 # HarmonyOS 技能库
 
-> **版本**：HarmonyOS 26.0.0 / API 26（Release，2026-08-29；底座 OpenHarmony 7.0，商用版 HarmonyOS 7.0.0.105；DevEco Studio Patch 26.0.0.865，2026-10-31（上一 Patch 26.0.0.851，2026-09-23）；鸿蒙电脑版 Beta2 26.0.0.220，2026-11-06（Beta1 26.0.0.201 公测首发，2026-10-08）；Windows/macOS Beta2 26.0.0.621，2026-07-28）；HarmonyOS 26.0.1 / API 26.0.1（Beta1，2026-11-10；DevEco Studio 26.0.1.290；SDK 26.0.1 Beta1 基于 OpenHarmony SDK 26.0.1.120；增量尝鲜版本，Beta 版工具开发的应用不能上架应用市场）；HarmonyOS 6.1.1 / API 24（Release，2026-05-26；Patch 6.1.1.290，2026-06-30）
-> **更新时间**：2026-11-23
+> **版本**：HarmonyOS 26.0.0 / API 26（Release，2026-08-29；底座 OpenHarmony 7.0，商用版 HarmonyOS 7.0.0.105；DevEco Studio Patch 26.0.0.865，2026-10-31（上一 Patch 26.0.0.851，2026-09-23）；鸿蒙电脑版 Beta3 26.0.0.221，2026-11-23；Beta2 26.0.0.220，2026-11-06；Beta1 26.0.0.201 公测首发，2026-10-08；Windows/macOS Beta2 26.0.0.621，2026-07-28）；HarmonyOS 26.0.1 / API 26.0.1（Beta1，2026-11-10；DevEco Studio 26.0.1.290；SDK 26.0.1 Beta1 基于 OpenHarmony SDK 26.0.1.120；增量尝鲜版本，Beta 版工具开发的应用不能上架应用市场）；HarmonyOS 6.1.1 / API 24（Release，2026-05-26；Patch 6.1.1.290，2026-06-30）
+> **更新时间**：2026-11-30
 > **官方文档**：https://developer.huawei.com/consumer/cn/doc/
 
 ---
@@ -48,7 +48,7 @@ HarmonyOS SDK 开放 API 总数 **50000+**，覆盖六大领域：
 | HarmonyOS 版本 | API 版本 | DevEco Studio | 性质 | 发布日期 |
 |---------------|---------|--------------|------|---------|
 | **26.0.1** | **26.0.1** | **26.0.1 Beta1（26.0.1.290，2026.11.10）** | **Beta（增量尝鲜）** | **2026.11.10** |
-| **26.0.0** | **26** | **26.0.0 Release（26.0.0.821，2026.08.29；Patch 26.0.0.851，2026.09.23；Patch 26.0.0.865，2026.10.31；鸿蒙电脑版 Beta2 26.0.0.220，2026.11.06（Beta1 26.0.0.201 公测首发，2026.10.08））；Beta2（26.0.0.621，2026.07.28）；Beta1（26.0.0.461，2026.06.12）** | **Release（最新稳定，推荐）** | **2026.08.29** |
+| **26.0.0** | **26** | **26.0.0 Release（26.0.0.821，2026.08.29；Patch 26.0.0.851，2026.09.23；Patch 26.0.0.865，2026.10.31；鸿蒙电脑版 Beta3 26.0.0.221，2026.11.23；Beta2 26.0.0.220，2026.11.06；Beta1 26.0.0.201 公测首发，2026.10.08）；Windows/macOS Beta2（26.0.0.621，2026.07.28）；Beta1（26.0.0.461，2026.06.12）** | **Release（最新稳定，推荐）** | **2026.08.29** |
 | **6.1.1** | **24** | **6.1.1 Release（6.1.1.280）；Patch（6.1.1.290，2026.06.30）** | **Release（生产推荐）** | **2026.05.26** |
 | **6.1.0** | **23** | **6.1.0 Release（6.1.0.830）** | **稳定** | **2026.04.20** |
 | 6.0.2 | 22 | 6.0.2 Release | 稳定 | 2026.01.21 |
@@ -130,6 +130,7 @@ HarmonyOS 开发套件 26.0.0 于 2026-08-29 正式 Release 发布，包含 Beta
 - **Release 阶段新增特性**：Beta2 之后 Release 阶段新增 8 个 Kit 的能力（Ability Kit 应用内存优化、ArkUI 窗口管理 C API、ArkWeb cookies 与错误页增强、ArkTS 容器跨线程传递、ArkGraphics 2D 3D 元数据、Audio Kit 录音降噪、Device Security Kit 图片内容证真、Performance Analysis Kit JS Crash 增强），详见下方「Release 阶段新增特性」章节
 - **DevEco Studio Patch（2026-09-23）**：DevEco Studio 26.0.0 Release 发布 Patch 版本（26.0.0.851），官方明确「无新增和增强特性」，仅修复工具链问题（Hvigor 6.26.4→6.26.8、HarmonyOS Emulator 26.0.0.400→26.0.0.402）；API 版本（26.0.0）与 HarmonyOS SDK（26.0.0.105）均无变化，开发者可按需升级以获得更稳定的开发体验
 - **DevEco Studio 鸿蒙电脑版公测首发（2026-10-08）**：DevEco Studio（鸿蒙电脑版）26.0.0 Beta1（26.0.0.201）首次发布公测版，提供开发、构建、调试、调优等能力，集成 DevEco Code 工具；配套 HarmonyOS 26.0.0 Release SDK、Hvigor 7.26.8、ohpm 6.0.1，modelVersion 26.0.0，compatibleSdkVersion 最低 5.0.0(12)，compileSdkVersion 26.0.0，targetSdkVersion 5.0.0(12)~26.0.0；命令行工具 codelinter 6.0.140 / hvigorw 7.26.8；获取方式为鸿蒙电脑应用市场 > 我的 > 应用尝鲜；与 Windows/macOS 版相比部分能力存在差异（见官方「工具能力差异」说明）
+- **DevEco Studio 鸿蒙电脑版 Beta3（2026-11-23）**：DevEco Studio（鸿蒙电脑版）26.0.0 Beta3（26.0.0.221）发布，新增特性为**鸿蒙电脑版 DevEco Code Plugin 首次发布**；配套 HarmonyOS 26.0.0 Release SDK、Hvigor 7.26.11、ohpm 6.0.1、modelVersion 26.0.0、Command Line 26.0.0.221、codelinter 6.0.140；compatibleSdkVersion 最低 5.0.0(12)，compileSdkVersion 26.0.0，targetSdkVersion 5.0.0(12)~26.0.0；API 版本（26.0.0）与 HarmonyOS SDK（26.0.0.105）均无变化
 
 ### 更新记录（2026-08-31）
 
@@ -287,6 +288,19 @@ HarmonyOS 开发套件 26.0.0 于 2026-08-29 正式 Release 发布，包含 Beta
 - **子技能同步**：system/SKILL.md、agc/SKILL.md、media/SKILL.md 的「API 26.0.1 Beta1 变更追踪」表格补齐 Map Kit、Game Service Kit、Graphics Accelerate Kit 三行
 - **版本声明一致性检查**：根 SKILL.md 版本行与更新时间行、8 个子技能 SKILL.md 版本声明、references 适用版本头部均为「26.0.0 / API 26（Release）为最新基线、6.1.1 / API 24（Release）为存量兼容」；修正 `dev/references/publish.md` 头部将 API 23 / 22 表述为当前「稳定」的口径，标注为历史版本；未发现「生产环境推荐 API 24」残留
 - **README.md 核对**：版本信息表、徽章（API 24/26、HarmonyOS 26）与实际基准一致；文档统计 138 篇（dev 35、system 52、media 11、ai-meta 6、design 14、agc 8、samples 8、templates 4）与实际文件数一致
+
+### 更新记录（2026-11-30）
+
+- **版本检查**：官方版本列表（更新时间 2026-11-17 16:15）最新仍为 **26.0.1 Beta1**（2026/11/10），未发布 26.0.2 / 26.1.0 / 27.0.0；26.0.0 Release 仍为推荐版本，官方使用建议不变（26.0.0：新开发应用推荐使用 / 已开发应用推荐升级；6.1.1(24)：按需使用 / 按需升级）
+- **DevEco Studio 鸿蒙电脑版 Beta3（本次新收录）**：26.0.0 版本概览页面（更新时间 2026-11-23 21:09）新增 **DevEco Studio 26.0.0 Beta3（26.0.0.221）**（2026-11-23 发布）
+  - 新增和增强特性：**鸿蒙电脑版 DevEco Code Plugin 首次发布**（官方新增和增强特性页仅此一项）
+  - 配套关系：HarmonyOS 26.0.0 Release SDK、Hvigor 7.26.11、ohpm 6.0.1、modelVersion 26.0.0、Command Line 26.0.0.221、codelinter 6.0.140；compatibleSdkVersion 最低 5.0.0(12)，compileSdkVersion 26.0.0，targetSdkVersion 5.0.0(12)~26.0.0
+  - Windows/macOS 版最新仍为 26.0.0.865 Patch（2026-10-31）；API 版本（26.0.0）与 HarmonyOS SDK（26.0.0.105 / OpenHarmony 7.0）均无变化
+- **OS 新增和增强特性核对**：26.0.0 页（更新时间 2026-11-11 10:53）与 26.0.1 页（更新时间 2026-11-13 18:44）更新时间与上次核对一致，26.0.1 Beta1 的 35 个 Kit 条目与 26.0.0 Release 章节逐项比对无新增或变更
+- **官方首页 Kit 列表核对**：应用框架 15、系统 35、媒体 10、图形 6、应用服务 28、AI 10 共 104 个 Kit，与 references 文件一一对应，无新增 Kit；Enterprise Foundation Kit（企业办公服务）与 Mechanic Kit 仍未在首页 Kit 列表展示，沿用「以指南页 / SDK 页面为准」的收录方式；Data Protection Kit 与 Data Loss Prevention Kit 仍为同一服务的不同分类名称
+- **文档同步**：根 SKILL.md（版本行 / 更新时间 / 版本历史 / 26.0.0 版本说明）、dev/SKILL.md（版本说明）、templates/references/deveco-templates.md（DevEco Studio 版本提示）、README.md（版本信息表 / 版本变更追踪）同步 Beta3 信息
+- **版本声明一致性检查**：根 SKILL.md 版本行与更新时间行、8 个子技能 SKILL.md 版本声明均为「26.0.0 / API 26（Release）为最新基线、6.1.1 / API 24（Release）为存量兼容」；references 中以 `> **适用版本**：` 开头的头部行均为 26.0.0 / API 26 口径，各 Kit 真实最低版本声明（如 5.1.0(18)+、6.0.2(22)+）原样保留；未发现「生产环境推荐 API 24」「API 26（Beta2）」等旧表述
+- **README.md 核对**：版本信息表与根 SKILL.md 版本历史一致；文档统计 138 篇（dev 35、system 52、media 11、ai-meta 6、design 14、agc 8、samples 8、templates 4）与实际文件数一致，徽章无需调整
 
 ---
 

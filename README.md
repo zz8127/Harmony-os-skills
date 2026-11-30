@@ -41,13 +41,14 @@
 
 | 项目 | 版本 | 说明 | 日期 |
 |------|------|------|------|
-| HarmonyOS | 26.0.0 (Release) | API 26（DevEco Studio 26.0.0.865 Patch，2026-10-31；鸿蒙电脑版 Beta2 26.0.0.220，2026-11-06；SDK 26.0.0.105 / OpenHarmony 7.0），最新稳定版本（官方推荐） | 2026-11-23 |
+| HarmonyOS | 26.0.0 (Release) | API 26（DevEco Studio 26.0.0.865 Patch，2026-10-31；鸿蒙电脑版 Beta3 26.0.0.221，2026-11-23；SDK 26.0.0.105 / OpenHarmony 7.0），最新稳定版本（官方推荐） | 2026-11-30 |
 | HarmonyOS | 26.0.1 (Beta) | API 26.0.1（DevEco Studio 26.0.1 Beta1，26.0.1.290；SDK 26.0.1 Beta1，基于 OpenHarmony SDK 26.0.1.120），增量尝鲜版本，不可上架应用市场 | 2026-11-10 |
 | HarmonyOS | 6.1.1 (Release) | API 24（DevEco Studio 6.1.1.290），存量设备主力（占比 84.93%），官方标注「按需使用/按需升级」 | 2026-06-30 |
 | HarmonyOS | 6.1.0 (稳定) | API 23（DevEco Studio 6.1.0.830），历史稳定版本 | 2026-04-20 |
 
 ## 版本变更追踪
 
+- **版本核对（2026-11-30）**：官方版本列表（更新时间 2026-11-17）最新仍为 26.0.1 Beta1（2026-11-10），26.0.0 Release 保持推荐版本，未发布 26.0.2 / 26.1.0 / 27.0.0；OS 新增和增强特性页（26.0.0 更新于 2026-11-11、26.0.1 更新于 2026-11-13）与首页 Kit 列表（应用框架 15、系统 35、媒体 10、图形 6、应用服务 28、AI 10）逐项核对无新增 Kit、无特性变化。新增收录 **DevEco Studio（鸿蒙电脑版）26.0.0 Beta3（26.0.0.221，2026-11-23）**：新增特性为鸿蒙电脑版 DevEco Code Plugin 首次发布，配套 Hvigor 7.26.11、ohpm 6.0.1、Command Line 26.0.0.221、codelinter 6.0.140，API 与 SDK 版本无变化。
 - **版本核对（2026-11-23）**：官方最新版本仍为 26.0.1 Beta1（2026-11-10），26.0.0 Release 保持推荐版本，未发布 26.0.2 / 26.1.0 / 27.0.0；OS 新增和增强特性页与首页 Kit 列表逐项核对无新增 Kit。补齐 Map Kit、Game Service Kit、Graphics Accelerate Kit、User Authentication Kit 四处的 26.0.1 新增能力记录，并同步 system / agc / media 子技能的 26.0.1 变更追踪表。
 - **API 26.0.1 (26.0.1 Beta1，2026-11-10)**：增量尝鲜版本，官方标注「按需使用 / 按需升级」，Beta 版 DevEco Studio 开发的应用不能上架应用市场。35 个 Kit 新增或增强：Ability Kit 子进程信息查询、ArkTS `JSON.parseSendable` 与容器 Map 新接口、ArkUI 预加载 NavDestination / 动画 C API / TabContent `tabBarVisibility`、Basic Services Kit USB 管理与板级硬件信息、Core File Kit 卷管理、MDM Kit 打印机白名单与精确定时器、PDF Kit 自由绘制与多色高亮、Spatial Recon Kit 分档渲染与碰撞检测、Intents Kit 热词（可视可说）、Core Speech Kit 播报暂停/继续、IAP Kit 支付优惠查询等。**新增 Kit：Enterprise Foundation Kit（企业办公服务）**，提供企业场景下的数据备份与还原（仅 PC/2in1）。配套 DevEco Studio 26.0.1 Beta1（26.0.1.290）、Hvigor 6.26.20、ohpm 26.0.1.220、modelVersion 26.0.1，已收录至根 SKILL.md「HarmonyOS 26.0.1 新增特性」与各领域「26.0.1 Beta1 变更追踪」章节。
 - **API 24 (6.1.1 Release)**：已发布。各 Skill 的 SKILL.md 中均含"API 24 Beta1 变更追踪"章节，记录 Ability Kit / ArkUI / ArkTS / ArkWeb / FAST Kit / Content Embed Kit / Enterprise Threat Protection Kit 等变更。
