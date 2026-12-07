@@ -545,6 +545,13 @@ DevEco Testing 是 HarmonyOS 开发套件中的测试服务工具（独立于 De
 | Beta2（26.0.0.400） | 上架预检效率提升（综合预检检测时长 8 小时降至 6 小时）；内存泄露检测支持 Kotlin；支持命令行执行测试服务（场景化性能、性能基础质量、稳定性基础质量、应用上架预检） |
 | Beta1（26.0.0.300） | 稳定性检测增强（支持指定入口定向激发稳定性问题、覆盖更全的内存泄漏检测）；UX 检测支持直板机、折叠屏多设备布局对比检测 |
 
+**26.0.1 版本演进**（增量版本，官方标注「按需使用 / 按需升级」）：
+
+| 版本 | 新增和增强特性 |
+|------|--------------|
+| 26.0.1 Release（26.0.1.105） | 内存泄漏检测服务的 ArkUI 组件 / ArkTS 对象泄漏类型问题支持提供引用链分析定位日志（位于定位日志目录下）；修复旧版本测试服务卡片跨版本升级（6.1→26.0）后出现重复卡片的缺陷 |
+| 26.0.1 Beta（26.0.1.100） | 性能指标监控服务支持 ArkTS 主线程内存监测（展示主线程 ArkTS 内存曲线）；Hypium 新增自定义 hilog 抓取和检测能力；hypium_mcp 界面操作工具新增按控件查找条件操作控件的能力 |
+
 > 官方版本概览页配套版本表格未列出 DevEco Testing，其为独立的测试服务工具，版本说明位于版本说明导航的独立页面。
 
 ---
@@ -558,5 +565,6 @@ DevEco Testing 是 HarmonyOS 开发套件中的测试服务工具（独立于 De
 - @ohos.UiTest API 参考：https://developer.huawei.com/consumer/cn/doc/harmonyos-references/js-apis-uitest
 - DevEco Studio 测试指导：https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-instrument-test
 - DevEco Testing 新增和增强特性（26.0.0）：https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/deveco-testing-releasenotes-2600
+- DevEco Testing 新增和增强特性（26.0.1）：https://developer.huawei.com/consumer/cn/doc/doccenter-release-notes/deveco-testing-releasenotes-2601
 - aa test 命令指南：https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/aa-tool
 - AGC 云测试：https://developer.huawei.com/consumer/cn/service/josp/agc/

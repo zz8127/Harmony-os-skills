@@ -55,9 +55,15 @@ ArkUI通过编译器生成特定函数，将UI组件更新和数据变更**细�
 
 参考：https://developer.huawei.com/consumer/cn/doc/harmonyos-releases/os-new-feature-2600
 
-## 26.0.1 Beta1 新增（2026-11-10）
+## 26.0.1 新增（Beta1 2026-11-10 / Release 2026-11-30）
 
-> 26.0.1 为 26.0.0 的增量版本（Beta1，2026-11-10），仅供尝鲜；知识库基线仍为 HarmonyOS 26.0.0 / API 26（Release）。
+> 26.0.1 为 26.0.0 的增量版本（2026-11-30 Release，官方标注「按需使用 / 按需升级」）；知识库基线仍为 HarmonyOS 26.0.0 / API 26（Release）。
+
+**Release 阶段新增（2026-11-30）**：
+
+- **无障碍树绑定 C API**：新增 C API，支持将外部的 ArkUI 子树绑定到第三方框架无障碍树中指定的占位节点上（`OH_ArkUI_AccessibilityBindExportTree`），同时提供解绑接口（`OH_ArkUI_AccessibilityUnbindExportTree`），便于三方 UI 框架接入系统无障碍能力
+
+**Beta1 阶段新增（2026-11-10）**：
 
 - **LazyForEach 组件复用配置**：`onDataReloaded` 新增同名接口，支持配置是否允许在更新过程中复用旧的子组件
 - **窗口焦点状态与 Z 序参数**：窗口管理新增窗口焦点状态变化信息 `WindowFocusState`，以及调整主窗口 Z 序时使用的位置参数 `WindowPositionParams`

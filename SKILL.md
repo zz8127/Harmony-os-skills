@@ -7,8 +7,8 @@ description: |
 
 # HarmonyOS 技能库
 
-> **版本**：HarmonyOS 26.0.0 / API 26（Release，2026-08-29；底座 OpenHarmony 7.0，商用版 HarmonyOS 7.0.0.105；DevEco Studio Patch 26.0.0.865，2026-10-31（上一 Patch 26.0.0.851，2026-09-23）；鸿蒙电脑版 Beta3 26.0.0.221，2026-11-23；Beta2 26.0.0.220，2026-11-06；Beta1 26.0.0.201 公测首发，2026-10-08；Windows/macOS Beta2 26.0.0.621，2026-07-28）；HarmonyOS 26.0.1 / API 26.0.1（Beta1，2026-11-10；DevEco Studio 26.0.1.290；SDK 26.0.1 Beta1 基于 OpenHarmony SDK 26.0.1.120；增量尝鲜版本，Beta 版工具开发的应用不能上架应用市场）；HarmonyOS 6.1.1 / API 24（Release，2026-05-26；Patch 6.1.1.290，2026-06-30）
-> **更新时间**：2026-11-30
+> **版本**：HarmonyOS 26.0.0 / API 26（Release，2026-08-29；底座 OpenHarmony 7.0，商用版 HarmonyOS 7.0.0.105；DevEco Studio Patch 26.0.0.865，2026-10-31（上一 Patch 26.0.0.851，2026-09-23）；鸿蒙电脑版 Beta3 26.0.0.221，2026-11-23；Beta2 26.0.0.220，2026-11-06；Beta1 26.0.0.201 公测首发，2026-10-08；Windows/macOS Beta2 26.0.0.621，2026-07-28）；HarmonyOS 26.0.1 / API 26.0.1（Release，2026-11-30；DevEco Studio 26.0.1 Release 26.0.1.450；SDK 26.0.1 Release 基于 OpenHarmony SDK 26.0.1.130；Beta1 26.0.1.290，2026-11-10；增量版本，官方标注按需使用/按需升级）；HarmonyOS 6.1.1 / API 24（Release，2026-05-26；Patch 6.1.1.290，2026-06-30）
+> **更新时间**：2026-12-07
 > **官方文档**：https://developer.huawei.com/consumer/cn/doc/
 
 ---
@@ -47,7 +47,7 @@ HarmonyOS SDK 开放 API 总数 **50000+**，覆盖六大领域：
 
 | HarmonyOS 版本 | API 版本 | DevEco Studio | 性质 | 发布日期 |
 |---------------|---------|--------------|------|---------|
-| **26.0.1** | **26.0.1** | **26.0.1 Beta1（26.0.1.290，2026.11.10）** | **Beta（增量尝鲜）** | **2026.11.10** |
+| **26.0.1** | **26.0.1** | **26.0.1 Release（26.0.1.450，2026.11.30；SDK 26.0.1 Release 基于 OpenHarmony SDK 26.0.1.130；Beta1 26.0.1.290，2026.11.10）** | **Release（增量版本，按需使用）** | **2026.11.30** |
 | **26.0.0** | **26** | **26.0.0 Release（26.0.0.821，2026.08.29；Patch 26.0.0.851，2026.09.23；Patch 26.0.0.865，2026.10.31；鸿蒙电脑版 Beta3 26.0.0.221，2026.11.23；Beta2 26.0.0.220，2026.11.06；Beta1 26.0.0.201 公测首发，2026.10.08）；Windows/macOS Beta2（26.0.0.621，2026.07.28）；Beta1（26.0.0.461，2026.06.12）** | **Release（最新稳定，推荐）** | **2026.08.29** |
 | **6.1.1** | **24** | **6.1.1 Release（6.1.1.280）；Patch（6.1.1.290，2026.06.30）** | **Release（生产推荐）** | **2026.05.26** |
 | **6.1.0** | **23** | **6.1.0 Release（6.1.0.830）** | **稳定** | **2026.04.20** |
@@ -59,7 +59,7 @@ HarmonyOS SDK 开放 API 总数 **50000+**，覆盖六大领域：
 | 5.0.4 | 16 | 5.0.4 Release | 稳定 | 2025.03.29 |
 | 5.0.2 | 14 | 5.0.2 Release | 稳定 | 2025.01.27 |
 
-> ⚠️ **官方版本使用建议（2026-11-10）**：**API 26.0.0 为推荐版本**——新开发应用「推荐使用」，已开发应用「推荐升级」。**API 26.0.1（26.0.1 Beta1）** 为增量尝鲜版本，官方标注「按需使用 / 按需升级」，Beta 版 DevEco Studio 开发的应用不能上架应用市场。API 24（HarmonyOS 6.1.1 Release）为「按需使用/按需升级」，存量设备占比 84.93%，仍是当前在网主力。API 26 于 2026-08-29 正式 Release（配套 HarmonyOS SDK 26.0.0.105 / OpenHarmony 7.0）；targetSdkVersion ≥ 26.0.0 需关注「针对所有应用的变更」。
+> ⚠️ **官方版本使用建议（2026-12-07）**：**API 26.0.0 为推荐版本**——新开发应用「推荐使用」，已开发应用「推荐升级」。**API 26.0.1（26.0.1 Release，2026-11-30）** 为增量版本，官方标注「按需使用 / 按需升级」，如需体验尝鲜特性可使用该版本创建工程。API 24（HarmonyOS 6.1.1 Release）为「按需使用/按需升级」，存量设备占比 84.93%，仍是当前在网主力。API 26 于 2026-08-29 正式 Release（配套 HarmonyOS SDK 26.0.0.105 / OpenHarmony 7.0）；targetSdkVersion ≥ 26.0.0 需关注「针对所有应用的变更」。
 
 ### 6.1.1 Patch 版本说明（2026-06-30）
 
@@ -302,13 +302,32 @@ HarmonyOS 开发套件 26.0.0 于 2026-08-29 正式 Release 发布，包含 Beta
 - **版本声明一致性检查**：根 SKILL.md 版本行与更新时间行、8 个子技能 SKILL.md 版本声明均为「26.0.0 / API 26（Release）为最新基线、6.1.1 / API 24（Release）为存量兼容」；references 中以 `> **适用版本**：` 开头的头部行均为 26.0.0 / API 26 口径，各 Kit 真实最低版本声明（如 5.1.0(18)+、6.0.2(22)+）原样保留；未发现「生产环境推荐 API 24」「API 26（Beta2）」等旧表述
 - **README.md 核对**：版本信息表与根 SKILL.md 版本历史一致；文档统计 138 篇（dev 35、system 52、media 11、ai-meta 6、design 14、agc 8、samples 8、templates 4）与实际文件数一致，徽章无需调整
 
+### 更新记录（2026-12-07）
+
+- **版本检查（本次为新版本发布）**：官方版本列表确认 **26.0.1 已于 2026/11/30 正式 Release**（API 26.0.1，DevEco Studio 26.0.1 Release 26.0.1.450，HarmonyOS SDK 26.0.1 Release 基于 OpenHarmony SDK Ohos_sdk_public 26.0.1.130），未发布 26.0.2 / 26.1.0 / 27.0.0；官方使用建议为 26.0.1「按需使用 / 按需升级」，26.0.0 仍为「推荐使用 / 推荐升级」，6.1.1(24) 为「按需使用 / 按需升级」
+- **26.0.0 配套核对**：26.0.0 版本概览无变化——Windows/macOS 最新仍为 26.0.0.865 Patch（2026-10-31），鸿蒙电脑版最新仍为 Beta3（26.0.0.221，2026-11-23），SDK 26.0.0.105 / OpenHarmony 7.0 无变化
+- **OS 新增和增强特性（26.0.1 Release 阶段）**：官方 OS 新增和增强特性页新增「26.0.1 Release」章节，在 Beta1 的 35 个 Kit 基础上新增 2 项能力
+  - 应用框架：ArkUI 新增 C API，支持将外部 ArkUI 子树绑定到第三方框架无障碍树中指定的占位节点（`OH_ArkUI_AccessibilityBindExportTree`）及解绑接口（`OH_ArkUI_AccessibilityUnbindExportTree`）
+  - 应用服务：Contact Kit 新增联系人重要日期类定义 `SignificantDate`
+- **DevEco Studio 26.0.1 Release（26.0.1.450）**：工具链 Hvigor 6.26.20→6.26.22、Emulator 26.0.1.100→26.0.1.200、Command Line 26.0.1.450；新增 [Lite] Native C++ 工程模板（Lite Wearable）、App Killed 日志按类型/时间范围过滤、2in1 Foldable 品类 MateBook Fold S 模拟器、`abiFilters` 支持 armv8m/riscv32（仅 LiteWearable）、`filter.include` 指定打包 Native 产物、Native Leaks 会话数据导入导出、ArkTS Snapshot Comparison 聚类展示
+- **DevEco Testing 26.0.1 Release（26.0.1.105）**：内存泄漏检测的 ArkUI 组件/ArkTS 对象泄漏类型问题支持提供引用链分析定位日志
+- **Kit 列表对比**：官方文档首页六大领域 Kit（应用框架 15、系统 35、媒体 10、图形 6、应用服务 28、AI 10）与现有 references/ 文件完整对应，无新增 Kit；Enterprise Foundation Kit 与 Mechanic Kit 仍未在首页 Kit 列表展示，沿用「以指南页 / SDK 页面为准」的收录方式；Data Protection Kit 与 Data Loss Prevention Kit 仍为同一服务的不同分类名称
+- **文档更新**：根 SKILL.md（版本行 / 更新时间 / 版本历史 / 26.0.1 章节 Release 阶段特性与工具链）、`dev/references/ui-development.md`（ArkUI 无障碍树绑定 C API）、`dev/references/app-service-kits.md`（Contact Kit SignificantDate）、`dev/references/testing.md`（DevEco Testing 26.0.1）、`templates/references/deveco-templates.md`（DevEco Studio 26.0.1 Release 配套）、dev/SKILL.md（版本表与 26.0.1 变更追踪）、README.md（版本信息表 / 版本变更追踪）
+- **版本声明一致性检查**：根 SKILL.md 版本行与更新时间行、8 个子技能 SKILL.md 版本声明均为「26.0.0 / API 26（Release）为最新基线、6.1.1 / API 24（Release）为存量兼容」；references 中以 `> **适用版本**：` 开头的头部行均为 26.0.0 / API 26 口径，各 Kit 真实最低版本声明（如 5.1.0(18)+、6.0.2(22)+）原样保留；未发现「生产环境推荐 API 24」「API 26（Beta2）」等旧表述
+- **README.md 核对**：版本信息表与根 SKILL.md 版本历史一致；文档统计 138 篇（dev 35、system 52、media 11、ai-meta 6、design 14、agc 8、samples 8、templates 4）与实际文件数一致，徽章无需调整
+
 ---
 
-## HarmonyOS 26.0.1 新增特性（API 26.0.1 Beta1，2026-11-10）
+## HarmonyOS 26.0.1 新增特性（API 26.0.1，Beta1 2026-11-10 / Release 2026-11-30）
 
 ### 版本说明
 
-26.0.1 是 26.0.0 的增量版本，仅供对新增特性有需求的开发者尝鲜使用；官方使用建议为「按需使用 / 按需升级」，Beta 版 DevEco Studio 开发的应用不能上架应用市场。配套 API 26.0.1、DevEco Studio 26.0.1 Beta1（26.0.1.290）、HarmonyOS SDK 26.0.1 Beta1（基于 OpenHarmony SDK Ohos_sdk_public 26.0.1.120）；开发态 modelVersion 26.0.1，compileSdkVersion 26.0.1，compatibleSdkVersion 最低 4.0.0(10)，targetSdkVersion 4.0.0(10)~26.0.1；工具链 Hvigor 6.26.20、ohpm 26.0.1.220、HarmonyOS Emulator 26.0.1.100、codelinter 6.0.240、hstack 6.1.0、Node.js 24.14.1。
+26.0.1 是 26.0.0 的增量版本，已于 2026-11-30 正式 Release（配套 DevEco Studio 26.0.1 Release 26.0.1.450、HarmonyOS SDK 26.0.1 Release 基于 OpenHarmony SDK Ohos_sdk_public 26.0.1.130），官方使用建议为「按需使用 / 按需升级」——如需体验尝鲜特性可使用该版本创建工程。历史 Beta1（2026-11-10）配套 DevEco Studio 26.0.1 Beta1（26.0.1.290）、HarmonyOS SDK 26.0.1 Beta1（基于 OpenHarmony SDK 26.0.1.120），Beta 版 DevEco Studio 开发的应用不能上架应用市场。开发态 modelVersion 26.0.1，compileSdkVersion 26.0.1，compatibleSdkVersion 最低 4.0.0(10)，targetSdkVersion 4.0.0(10)~26.0.1；Release 工具链 Hvigor 6.26.22、ohpm 26.0.1.220、HarmonyOS Emulator 26.0.1.200、codelinter 6.0.240、hstack 6.1.0、Node.js 24.14.1（Beta1 为 Hvigor 6.26.20、Emulator 26.0.1.100）。
+
+### Release 阶段新增特性（Beta1 后，2026-11-30）
+
+- **ArkUI**：新增 C API，支持将外部的 ArkUI 子树绑定到第三方框架无障碍树中指定的占位节点上（`OH_ArkUI_AccessibilityBindExportTree`），同时提供解绑接口（`OH_ArkUI_AccessibilityUnbindExportTree`），便于三方 UI 框架接入系统无障碍能力
+- **Contact Kit**：新增联系人重要日期的类定义 `SignificantDate`，用于描述联系人的重要日期信息
 
 ### 应用框架
 
@@ -365,7 +384,17 @@ HarmonyOS 开发套件 26.0.0 于 2026-08-29 正式 Release 发布，包含 Beta
 - **Game Service Kit**：实况窗后台保活支持本地调试；新增游戏触控区域设置；基础游戏服务支持 Car 设备
 - **Graphics Accelerate Kit**：游戏资源加速新增资源包后台下载开关的查询与设置
 
-### 工具链（DevEco Studio 26.0.1 Beta1）
+### 工具链（DevEco Studio 26.0.1）
+
+**26.0.1 Release（26.0.1.450，2026-11-30）新增**：
+
+- 工程模板新增用于 Lite Wearable 设备的 [Lite] Native C++ 模板
+- 查看 App Killed（应用终止）日志支持按类型批量过滤与按时间范围过滤
+- 2in1 Foldable 品类新增 MateBook Fold S 模拟器
+- 工程级与模块级 `build-profile.json5` 的 `abiFilters` 支持配置为 armv8m 或 riscv32（仅 LiteWearable 设备）；`filter` 下新增 `include` 字段，用于指定需要打包的 Native 产物（支持隐藏目录下的文件，不支持隐藏文件）
+- Native Leaks 泳道会话数据支持导入导出；ArkTS Snapshot 泳道 Comparison 区域支持聚类展示构造器或对象
+
+**26.0.1 Beta1（26.0.1.290，2026-11-10）新增**：
 
 - 支持开发 API 26.0.1 工程；支持批量导入和批量移除 CMake 工程构建生成的 so 库
 - 签名信息默认存放至工程 `.sign/sign-config.json5`（与 build-profile.json5 同名方案时优先）
