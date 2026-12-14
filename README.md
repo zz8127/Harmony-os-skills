@@ -41,13 +41,14 @@
 
 | 项目 | 版本 | 说明 | 日期 |
 |------|------|------|------|
-| HarmonyOS | 26.0.0 (Release) | API 26（DevEco Studio 26.0.0.865 Patch，2026-10-31；鸿蒙电脑版 Beta3 26.0.0.221，2026-11-23；SDK 26.0.0.105 / OpenHarmony 7.0），官方推荐版本 | 2026-12-07 |
+| HarmonyOS | 26.0.0 (Release) | API 26（DevEco Studio 26.0.0.865 Patch，2026-10-31；鸿蒙电脑版 Beta3 26.0.0.221，2026-11-23；SDK 26.0.0.105 / OpenHarmony 7.0），官方推荐版本 | 2026-12-14 |
 | HarmonyOS | 26.0.1 (Release) | API 26.0.1（DevEco Studio 26.0.1 Release，26.0.1.450；SDK 26.0.1 Release，基于 OpenHarmony SDK 26.0.1.130），增量版本，官方标注「按需使用/按需升级」 | 2026-11-30 |
 | HarmonyOS | 6.1.1 (Release) | API 24（DevEco Studio 6.1.1.290），存量设备主力（占比 84.93%），官方标注「按需使用/按需升级」 | 2026-06-30 |
 | HarmonyOS | 6.1.0 (稳定) | API 23（DevEco Studio 6.1.0.830），历史稳定版本 | 2026-04-20 |
 
 ## 版本变更追踪
 
+- **版本核对（2026-12-14）**：官方版本说明导航「最新版本」仍为 **26.0.1**（Release，2026-11-30），未发布 26.0.2 / 26.1.0 / 27.0.0；DevEco Studio（Windows/macOS）最新仍为 26.0.0.865 Patch（26.0.0 页更新于 2026-11-11）、26.0.1 线为 26.0.1 Release 26.0.1.450 / Beta1 26.0.1.290（页更新于 2026-11-13），HarmonyOS SDK 无变化；OS 新增和增强特性页（26.0.1 更新于 2026-11-30 18:30）内容与上次核对一致，仍为 ArkUI 无障碍树绑定/解绑 C API 与 Contact Kit `SignificantDate` 两项；首页 Kit 列表（应用框架 15、系统 35、媒体 10、图形 6、应用服务 28、AI 10）逐项核对无新增 Kit。本次补充 **26.0.1 Release API 变更清单**（apidiff-26012，4 个 Kit）：Contacts Kit 新增 `Contact.significantDates` / `SignificantDate` / `SignificantDateType`，且 `contact.Event` 自 26.0.1 起废弃；Input Kit `pointer.setPointerStyle` 系列新增错误码 202；Network Kit `VpnConnection.create` 移除错误码 201 与 `ohos.permission.INTERNET` 要求；Ability Kit `saveEditedContentWithImage` 入参命名更正为 `pixelMap`。版本历史表中 6.1.1 的「生产推荐」表述已按官方口径改为「存量兼容，按需升级」。
 - **版本核对（2026-12-07）**：官方版本列表确认 **26.0.1 已于 2026-11-30 正式 Release**（API 26.0.1，DevEco Studio 26.0.1 Release 26.0.1.450，HarmonyOS SDK 26.0.1 Release 基于 OpenHarmony SDK 26.0.1.130），未发布 26.0.2 / 26.1.0 / 27.0.0；官方使用建议为 26.0.1「按需使用 / 按需升级」，26.0.0 仍为「推荐使用 / 推荐升级」。26.0.1 Release 阶段新增 2 项 Kit 能力：ArkUI 无障碍树绑定/解绑 C API（`OH_ArkUI_AccessibilityBindExportTree` / `OH_ArkUI_AccessibilityUnbindExportTree`）、Contact Kit 联系人重要日期类 `SignificantDate`；DevEco Studio 26.0.1 Release 新增 [Lite] Native C++ 模板（Lite Wearable）、App Killed 日志过滤、MateBook Fold S 模拟器、`abiFilters` armv8m/riscv32、`filter.include` 打包 Native 产物等，工具链升级至 Hvigor 6.26.22 / Emulator 26.0.1.200；DevEco Testing 26.0.1 Release（26.0.1.105）支持 ArkUI 组件/ArkTS 对象泄漏引用链分析定位日志。首页 Kit 列表（应用框架 15、系统 35、媒体 10、图形 6、应用服务 28、AI 10）逐项核对无新增 Kit。
 - **版本核对（2026-11-30）**：官方版本列表（更新时间 2026-11-17）最新仍为 26.0.1 Beta1（2026-11-10），26.0.0 Release 保持推荐版本，未发布 26.0.2 / 26.1.0 / 27.0.0；OS 新增和增强特性页（26.0.0 更新于 2026-11-11、26.0.1 更新于 2026-11-13）与首页 Kit 列表（应用框架 15、系统 35、媒体 10、图形 6、应用服务 28、AI 10）逐项核对无新增 Kit、无特性变化。新增收录 **DevEco Studio（鸿蒙电脑版）26.0.0 Beta3（26.0.0.221，2026-11-23）**：新增特性为鸿蒙电脑版 DevEco Code Plugin 首次发布，配套 Hvigor 7.26.11、ohpm 6.0.1、Command Line 26.0.0.221、codelinter 6.0.140，API 与 SDK 版本无变化。
 - **版本核对（2026-11-23）**：官方最新版本仍为 26.0.1 Beta1（2026-11-10），26.0.0 Release 保持推荐版本，未发布 26.0.2 / 26.1.0 / 27.0.0；OS 新增和增强特性页与首页 Kit 列表逐项核对无新增 Kit。补齐 Map Kit、Game Service Kit、Graphics Accelerate Kit、User Authentication Kit 四处的 26.0.1 新增能力记录，并同步 system / agc / media 子技能的 26.0.1 变更追踪表。

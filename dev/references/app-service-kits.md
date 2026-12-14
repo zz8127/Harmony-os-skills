@@ -331,7 +331,9 @@ Call Service Kit是HarmonyOS为开发者提供的应用内通话管理服务，�
 
 ### Contacts Kit（Release 阶段新增，2026-11-30）
 
-- **联系人重要日期**：新增联系人重要日期的类定义 `SignificantDate`，用于描述联系人的重要日期信息
+- **联系人重要日期**：新增 `Contact.significantDates` 字段与 `SignificantDate` 类（`dateType` / `dateValue` / `dateName`），用于描述联系人的重要日期
+- **日期类型枚举**：新增 `SignificantDateType`，包含 `DATE_TYPE_OTHER`(0)、`DATE_TYPE_BIRTHDAY`(1)、`DATE_TYPE_LUNAR_BIRTHDAY`(2)、`DATE_TYPE_ANNIVERSARY`(3)
+- **接口废弃**：`contact.Event` 类（含 `CUSTOM_LABEL` / `EVENT_ANNIVERSARY` / `EVENT_OTHER` / `EVENT_BIRTHDAY` / `INVALID_LABEL_ID` / `eventDate` / `labelName` / `labelId`）及 `Contact.events` 字段自 26.0.1 起废弃，新代码请使用 `SignificantDate`
 
 ### Call Service Kit（Beta1 阶段新增，2026-11-10）
 
