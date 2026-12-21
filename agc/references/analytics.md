@@ -1,6 +1,6 @@
 # AGC 分析服务
 
-> **适用版本**：HarmonyOS 5 及以上
+> **适用版本**：HarmonyOS 5 及以上；当前最新 HarmonyOS 26.0.0 = API 26（Release），兼容 HarmonyOS 6.1.1 = API 24（Release）。
 > **所属平台**：AppGallery Connect（AGC）
 
 ---

@@ -8,7 +8,7 @@ description: |
 # HarmonyOS 技能库
 
 > **版本**：HarmonyOS 26.0.0 / API 26（Release，2026-08-29；底座 OpenHarmony 7.0，商用版 HarmonyOS 7.0.0.105；DevEco Studio Patch 26.0.0.865，2026-10-31（上一 Patch 26.0.0.851，2026-09-23）；鸿蒙电脑版 Beta3 26.0.0.221，2026-11-23；Beta2 26.0.0.220，2026-11-06；Beta1 26.0.0.201 公测首发，2026-10-08；Windows/macOS Beta2 26.0.0.621，2026-07-28）；HarmonyOS 26.0.1 / API 26.0.1（Release，2026-11-30；DevEco Studio 26.0.1 Release 26.0.1.450；SDK 26.0.1 Release 基于 OpenHarmony SDK 26.0.1.130；Beta1 26.0.1.290，2026-11-10；增量版本，官方标注按需使用/按需升级）；HarmonyOS 6.1.1 / API 24（Release，2026-05-26；Patch 6.1.1.290，2026-06-30）
-> **更新时间**：2026-12-14
+> **更新时间**：2026-12-21
 > **官方文档**：https://developer.huawei.com/consumer/cn/doc/
 
 ---
@@ -59,7 +59,7 @@ HarmonyOS SDK 开放 API 总数 **50000+**，覆盖六大领域：
 | 5.0.4 | 16 | 5.0.4 Release | 稳定 | 2025.03.29 |
 | 5.0.2 | 14 | 5.0.2 Release | 稳定 | 2025.01.27 |
 
-> ⚠️ **官方版本使用建议（2026-12-14）**：**API 26.0.0 为推荐版本**——新开发应用「推荐使用」，已开发应用「推荐升级」。**API 26.0.1（26.0.1 Release，2026-11-30）** 为增量版本，官方标注「按需使用 / 按需升级」，如需体验尝鲜特性可使用该版本创建工程。API 24（HarmonyOS 6.1.1 Release）为「按需使用/按需升级」，存量设备占比 84.93%，仍是当前在网主力。API 26 于 2026-08-29 正式 Release（配套 HarmonyOS SDK 26.0.0.105 / OpenHarmony 7.0）；targetSdkVersion ≥ 26.0.0 需关注「针对所有应用的变更」。
+> ⚠️ **官方版本使用建议（2026-12-21）**：**API 26.0.0 为推荐版本**——新开发应用「推荐使用」，已开发应用「推荐升级」。**API 26.0.1（26.0.1 Release，2026-11-30）** 为增量版本，官方标注「按需使用 / 按需升级」，如需体验尝鲜特性可使用该版本创建工程。API 24（HarmonyOS 6.1.1 Release）为「按需使用/按需升级」，存量设备占比 84.93%，仍是当前在网主力。API 26 于 2026-08-29 正式 Release（配套 HarmonyOS SDK 26.0.0.105 / OpenHarmony 7.0）；targetSdkVersion ≥ 26.0.0 需关注「针对所有应用的变更」。
 
 ### 6.1.1 Patch 版本说明（2026-06-30）
 
@@ -329,6 +329,21 @@ HarmonyOS 开发套件 26.0.0 于 2026-08-29 正式 Release 发布，包含 Beta
 - **Kit 列表对比**：官方文档首页六大领域 Kit（应用框架 15、系统 35、媒体 10、图形 6、应用服务 28、AI 10）共 104 个，与现有 references/ 文件一一对应，无新增 Kit；Enterprise Foundation Kit、Mechanic Kit 仍未在首页 Kit 列表展示，沿用「以指南页 / SDK 页面为准」的收录方式；Data Protection Kit 与 Data Loss Prevention Kit 仍为同一服务的不同分类名称。首页将 Content Embed Kit、Pen Kit、Desktop Extension Kit 等归入与本库领域表不同的分类，本库保持以功能视角归类，不调整目录结构
 - **文档更新**：根 SKILL.md（更新时间 / 官方版本使用建议日期 / 版本历史 6.1.1 性质表述）、`dev/references/app-service-kits.md`（Contacts Kit `SignificantDate` 接口明细与 `contact.Event` 废弃说明）、README.md（版本信息表 / 版本变更追踪）
 - **版本声明一致性检查**：根 SKILL.md 版本行与更新时间行、8 个子技能 SKILL.md 版本声明均为「26.0.0 / API 26（Release）为最新基线、6.1.1 / API 24（Release）为存量兼容」；references 中以 `> **适用版本**：` 开头的头部行均为 26.0.0 / API 26 口径，各 Kit 真实最低版本声明（如 5.1.0(18)+、6.0.2(22)+）原样保留；版本历史表中 6.1.1 的「生产推荐」表述已按官方口径改为「存量兼容，按需升级」，未发现「生产环境推荐 API 24」「API 26（Beta2）」等旧表述
+- **README.md 核对**：版本信息表与根 SKILL.md 版本历史最新三行一致；文档统计 138 篇（dev 35、system 52、media 11、ai-meta 6、design 14、agc 8、samples 8、templates 4）与实际文件数一致，徽章无需调整
+
+### 更新记录（2026-12-21）
+
+- **版本检查（本次无新版本）**：官方版本列表（更新时间 2026-11-30 18:30）最新仍为 **26.0.1**（Release，2026/11/30），未发布 26.0.2 / 26.1.0 / 27.0.0；使用建议为 26.0.0「新开发应用推荐使用 / 已开发应用推荐升级」、26.0.1「按需使用 / 按需升级」、6.1.1(24)「按需使用 / 按需升级」
+- **配套版本核对**：26.0.0 版本概览页（更新时间 2026-11-23 21:09）无变化——DevEco Studio（Windows/macOS）最新仍为 26.0.0.865 Patch（2026-10-31），鸿蒙电脑版最新仍为 Beta3（26.0.0.221，2026-11-23），SDK 26.0.0.105 / OpenHarmony 7.0 不变；26.0.1 线仍为 26.0.1 Release（26.0.1.450）/ Beta1（26.0.1.290，DevEco Studio 26.0.1 特性页更新于 2026-11-13 18:44，Beta1 配套 Hvigor 6.26.20、ohpm 26.0.1.220、Emulator 26.0.1.100、modelVersion 26.0.1）
+- **OS 新增和增强特性页核对**：
+  - 26.0.0 页更新时间变为 2026-12-08 16:44，「26.0.0 Release 新增和增强特性」章节仍为已收录的 9 项（Ability Kit `appMemoryOptimizer`、ArkGraphics 2D 3D 元数据 C API、ArkTS 容器类跨线程拷贝传递、ArkUI 无转场动效 C API / 系统材质等级 / 窗口事件过滤 C API / 画中画自动启动 / 窗口姿态模式、ArkWeb subframe 错误页与隐私模式 cookies、Audio Kit 录音降噪模式、Device Security Kit 图片内容证真、Performance Analysis Kit `NativeModuleErrorInfo`、打包工具扫描重复 so 文件），逐条比对无新增
+  - 26.0.1 页更新时间仍为 2026-11-30 18:30，Release 阶段仍为 ArkUI 无障碍树绑定/解绑 C API 与 Contact Kit `SignificantDate` 两项
+- **Kit 列表对比**：官方文档首页六大领域 Kit（应用框架 15、系统 35、媒体 10、图形 6、应用服务 28、AI 10）共 104 个，与现有 references/ 文件一一对应，无新增 Kit、无 Kit 描述变更；Enterprise Foundation Kit、Mechanic Kit 仍未在首页 Kit 列表展示，沿用「以指南页 / SDK 页面为准」的收录方式；Data Protection Kit 与 Data Loss Prevention Kit 仍为同一服务的不同分类名称
+- **版本声明一致性检查**：根 SKILL.md 版本行与更新时间行、8 个子技能 SKILL.md 版本声明均为「HarmonyOS 26.0.0 / API 26（Release）为最新基线；HarmonyOS 6.1.1 / API 24（Release）为存量兼容」；references 中以 `> **适用版本**：` 开头的头部行除各 Kit 真实最低版本声明（`HarmonyOS 5.1.0(18)+`、`HarmonyOS 6.0.2(22)+`、`HarmonyOS 6.0+` 等，按规则原样保留）外均为 26.0.0 / API 26 口径
+  - 本次修正 `agc/references/analytics.md` 头部仅写「HarmonyOS 5 及以上」、未标注当前基线的偏差，补齐为「当前最新 HarmonyOS 26.0.0 = API 26（Release），兼容 6.1.1 = API 24（Release）」，最低版本事实原样保留
+  - 设计规范类 references（`atomic-service-design`、`design-changes`、`hmi-system-features`、`ux-best-practices`）头部为「HarmonyOS 设计指南」，不含具体 API 版本声明，与设计文档属性一致，无需改动
+  - 未发现「生产环境推荐 API 24」「API 26（Beta2）」「HarmonyOS 6.1 / API 23（稳定）」等旧表述
+- **文档更新**：根 SKILL.md（更新时间 / 官方版本使用建议日期 / 本更新记录）、`agc/references/analytics.md`（适用版本头部基线）、README.md（版本信息表 / 版本变更追踪）
 - **README.md 核对**：版本信息表与根 SKILL.md 版本历史最新三行一致；文档统计 138 篇（dev 35、system 52、media 11、ai-meta 6、design 14、agc 8、samples 8、templates 4）与实际文件数一致，徽章无需调整
 
 ---
